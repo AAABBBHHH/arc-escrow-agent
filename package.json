@@ -1,0 +1,20 @@
+{
+  "name": "arc-escrow-agent",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Deployment and reconciliation toolkit for an Arc testnet escrow agent workflow.",
+  "scripts": {
+    "check-env": "node scripts/check-env.mjs",
+    "sync:circle": "node scripts/sync-circle-transactions.mjs"
+  },
+  "dependencies": {
+    "@circle-fin/developer-controlled-wallets": "^4.6.0",
+    "@supabase/supabase-js": "latest",
+    "dotenv": "^16.4.7"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
+
